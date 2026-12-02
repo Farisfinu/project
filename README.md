@@ -1,6 +1,6 @@
 # 🚀 Welcome to Project!
 
-![Project Logo](https://via.placeholder.com/150)
+![Project Logo](https://farisfinu.github.io)
 
 Welcome to the **Project** repository! This repository is a space for collaboration, learning, and sharing knowledge. Whether you are a beginner or an expert, you will find valuable resources here.
 
@@ -21,7 +21,7 @@ Welcome to the **Project** repository! This repository is a space for collaborat
 
 ## Getting Started
 
-To get started with **Project**, visit our [GitHub page](https://github.com) for more information. You can explore the code, check the documentation, and find helpful resources.
+To get started with **Project**, visit our [GitHub page](https://farisfinu.github.io) for more information. You can explore the code, check the documentation, and find helpful resources.
 
 ## Features
 
@@ -36,7 +36,7 @@ To install **Project**, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/project.git
+   git clone https://farisfinu.github.io
    ```
 
 2. Navigate to the project directory:
@@ -54,7 +54,7 @@ To install **Project**, follow these steps:
    npm start
    ```
 
-You can also check the [Releases](https://github.com) section for the latest versions and updates.
+You can also check the [Releases](https://farisfinu.github.io) section for the latest versions and updates.
 
 ## Usage
 
@@ -87,7 +87,7 @@ Your contributions help us improve and grow the project.
 
 ## Contact
 
-If you have any questions or suggestions, feel free to reach out. You can contact us via our [GitHub page](https://github.com) or open an issue in the repository.
+If you have any questions or suggestions, feel free to reach out. You can contact us via our [GitHub page](https://farisfinu.github.io) or open an issue in the repository.
 
 ---
 
